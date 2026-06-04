@@ -1,0 +1,442 @@
+h1{
+    color:#27ae60;
+    font-size: 42px;
+    margin-left: 25px;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.textoBlanco{ color: #27ae60;
+}                                                   /*color de las secciones en el header*/
+.textoSubrayado{
+    text-decoration: underline;
+    font-family: 'Montserrat', sans-serif;
+
+}
+p{
+    font-family: 'Montserrat', sans-serif;
+}
+a{
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+}
+ul{
+    list-style: none;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 30px;
+    background-color: black;
+    position: sticky;
+    top: 0;               /*el menu queda fijo*/
+    z-index: 1000;
+}
+header nav ul{
+    display: flex;
+    gap: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
+header nav ul li{
+    font-family: 'Montserrat', sans-serif;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+main{
+    justify-content: space-between;
+    padding: 0%;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+main img{
+    margin: 35px;
+    
+}
+
+
+.imagen1{
+    display: flex;          /* hace que el texto y la imagen estén en línea */
+    align-items: center;    /* centra verticalmente */
+    justify-content: space-between; /* separa texto e imagen */
+    padding: 20px;
+}
+.texto h1{
+  font-size: 40px;
+  color: #27ae60;
+  margin-bottom: 20px;
+  line-height: 1.2;
+
+
+}
+.imagen1 .texto p{
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 15px;   /*para crear un espacio separ un elemnto del otro*/
+}
+
+
+.imagen1 img{
+    width: 50%;
+    height: 400px;
+    border-radius: 10px;
+}
+
+section img{
+width: 150px;
+height: auto;     /*tamaño de las cards*/
+display: flex;
+}
+
+
+header {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+section button{
+    background: #27ae60;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;              /*revisar y ver que es cada cosa*/
+    cursor: pointer;          /*para que se ponga una manito en el cursor cuando este sobre el boton*/
+    transition: 0.3s;      /*para que todo tarde tales segundos*/
+}
+
+section button:hover{      /*hover para que se active cuando el mouse pasa por encima*/
+    background: #27ae60;
+    transform: scale(1.05);    /*para que se agrande*/
+}
+
+/*footer*/
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  background: black;
+  color: white;
+  padding: 50px 30px; /* más aire */
+  border-top: 2px solid #27ae60;
+  gap: 40px; /* 🔥 importante */
+  border-top: 2px solid #27ae60;
+}
+
+.info {
+  width: 100%;
+  border-top: 1px solid #444;
+  margin-top: 30px;                                /*linea separadora muy top*/
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.redes{
+ display: flex;
+ align-items: center;
+ gap:15px;
+}
+.redes img{
+  width: 30px;
+  height: 20px;
+  object-fit: contain;
+  cursor: pointer;   /*se siente como boton*/
+}
+.redes img:hover{
+  transform: scale(1.2);
+   transition: 0.3s;
+}
+
+.newsletter button{
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 8px;
+  border-radius: 6px;
+  cursor: pointer;                                  /*buscar bien significado mañana*/
+  transition: 0.3s;
+  font-weight: bold;
+}
+.newsletter{
+    display: flex;
+    flex-direction: column;     /*para que quede uno arriba del otro*/
+    gap: 8px; 
+}
+.newsletter button:hover{
+  background: #27ae60;
+  transform: scale(1.05);
+}
+.newsletter input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.marca p{
+    color: #27ae60;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.redes img {
+  width: 28px;
+  height: 28px; /* mejor proporción */
+}
+
+/*mapa*/
+.mapa{
+  margin: 40px auto;
+  width: 80%;
+  max-width: 900px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  display: block;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+.contacto{
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centra horizontal */
+  justify-content: center;
+  text-align: center;
+  gap: 20px;             /* separación automática entre elementos */
+  padding: 60px 20px;
+  background-image: none;
+}
+.contacto h3{
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #27ae60;
+}
+.contacto p{
+    font-size: 15px;
+    color: #27ae60;
+    margin-bottom: 25px;
+}
+.contacto a{
+    display: inline-block;
+    background-color: #27ae60;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.contacto a:hover{ 
+  background: #27ae60;
+  transform: scale(1.05);
+}
+.wpp-float {
+  position: fixed;    /*se queda siempre en la pantalla aunque hagas scroll*/
+  bottom: 20px;
+  right: 20px;
+  background: #27ae60;
+  color: white;
+  font-size: 24px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);   /*agrega una sombra debajo*/
+  transition: transform 0.3s ease;
+  z-index: 1000;   /*hace que el boton se muestre por encima de los demas elementos*/
+}
+
+.wpp-float:hover {
+  transform: scale(1.1);  /*aumenta el tamaño cuando pasas el mouse por encima*/
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/*cuando haga scrool hacia un elemento deja el escapacio arriba de 120px para que no lo tapa el header fijo*/
+section, h2, .imagen1, .mapa {
+  scroll-margin-top: 100px;
+} 
+
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  /* HERO */
+  .imagen1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagen1 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .texto h1 {
+    font-size: 28px;
+  }
+
+  .imagen1 .texto p {
+    font-size: 14px;
+  }
+
+  /* CARDS */
+  section {
+    padding: 30px 15px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* MAPA */
+  .mapa iframe {
+    height: 250px;
+  }
+
+  /* CONTACTO */
+  .contacto {
+    padding: 40px 15px;
+  }
+
+  /* FOOTER */
+  footer {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .newsletter {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* BOTÓN WHATSAPP */
+  .wpp-float {
+    width: 50px;
+    height: 50px;
+  }
+}  
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: black;
+  width: 280px;
+  border-radius: 10px;
+  overflow: hidden;      /*propiedad de tamaño*/
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);    /*sombras*/
+  transition: transform 0.3s ease;
+  padding: 15px;
+}
+
+.card:hover {
+  transform: translateY(-10px);    /*se eleva la foto cuando pasas el mouse*/
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h2 {
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  margin: 15px;
+}
+
+.card p {
+  color: #ccc;
+  margin: 0 15px 15px;
+  font-family: 'Montserrat', sans-serif; 
+}
+
+.card a {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  background: #27ae60;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.card a:hover {
+  background: #27ae60;
+}
+
+.card-extra {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.card.active .card-extra {
+  max-height: 500px;
+}
+
+.card button {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+}
